@@ -500,3 +500,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Sem
 ### Performance
 - BullMQ scoring worker concurrency increased from 8 to 12
 - LMS certificate generation: 1.2s → async (response time 40ms)
+
+
+## [Unreleased] — 2026-12-09
+
+### Added
+- LMS: Configurable quiz retry limit per course (default: 3 attempts, 24h cooldown)
+- LMS: Certificate generation moved to async BullMQ job with polling endpoint
+- HRMS: Employee department hierarchy API (/api/v1/hrms/departments/tree)
+
+### Performance
+- BullMQ scoring worker concurrency increased from 8 to 12
+- LMS certificate generation: 1.2s → async (response time 40ms)
