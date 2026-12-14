@@ -160,3 +160,8 @@ interface AuditLog {
 ## Updated: 2026-12-03 (Thu)
 
 **Permission scope optimization:** Added short-circuit evaluation in `scopeToUser()` for SUPER_ADMIN role, bypassing scope computation entirely. Reduces middleware overhead by 2ms on every admin request.
+
+
+## Updated: 2026-12-14
+
+**Permission scope optimization:** Added short-circuit evaluation in `scopeToUser()` for SUPER_ADMIN role, bypassing scope computation entirely. Reduces middleware overhead by 2ms on every admin request.
